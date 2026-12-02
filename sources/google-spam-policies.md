@@ -4,9 +4,9 @@ url: https://developers.google.com/search/docs/essentials/spam-policies
 link: null
 gewicht: G0
 gelesen: '2026-10-06'
-fetched: '2026-11-01'
-sha256: 830f0cb76f6f6113377512c655fe9ab878352b9e1199c9104d0b372794c35a1f
-page_updated: '2026-08-28'
+fetched: '2026-12-02'
+sha256: 0d82b33495e970e3c99e692481107d9bdb9c4864e1318487a86a6df42dd8cf95
+page_updated: '2026-11-23'
 version: null
 ---
 
@@ -138,6 +138,28 @@ The following are common examples of malicious practices:
 - Malware is any software or mobile application specifically designed to harm a computer, a mobile device, the software it's running, or its users. Malware exhibits malicious behavior that can include installing software without user consent and installing harmful software such as viruses. Site owners sometimes don't realize that their downloadable files are considered malware, so these binaries might be hosted inadvertently.
 - Unwanted software is an executable file or mobile application that engages in behavior that is deceptive, unexpected, or that negatively affects the user's browsing or computing experience. Examples include software that switches your home page or other browser settings to ones you don't want, or apps that leak private and personal information without proper disclosure. Site owners should make sure they don't violate the Unwanted Software Policy and follow our guidelines.
 - Back button hijacking is when a site interferes with user browser navigation by manipulating the browser history or other functionalities, preventing them from using their back button to immediately get back to the page they came from.
+
+### Back button hijacking FAQ
+
+#### Some back button hijacking was caused by third-party advertising platforms. Are you preventing sites from importing code hosted by advertising platforms?
+
+No, site owners can continue to work with advertising platforms and import code that they host. We only take action on pages that exhibit back button hijacking behavior.
+
+#### Can users report sites that engage in back button hijacking?
+
+Yes, users can report potential spammy behavior through the spam submission report.
+
+#### Does this policy apply to sites in Google Discover?
+
+Yes, Discover is a part of Google Search and our spam policies apply to Discover as well.
+
+#### Does the back button hijacking policy apply if a user arrives at a website from a non-Search channel (such as social media) and experiences back button hijacking when trying to return to the source?
+
+If back button hijacking happens when a user is browsing within a browser, then the policy applies.
+
+#### Does the back button hijacking policy apply when a website opens an external app, which then prevents the user from returning to the original destination?
+
+No, app navigation and "open in app" behaviors are outside the scope of the back button hijacking policy.
 
 ## Misleading functionality
 

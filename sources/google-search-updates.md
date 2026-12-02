@@ -4,9 +4,9 @@ url: https://developers.google.com/search/updates
 link: null
 gewicht: monitoring
 gelesen: null
-fetched: '2026-11-01'
-sha256: b727584cb5c80161d38b3c312c3178f8285a2fe89845027d38ab58753236d290
-page_updated: '2026-10-26'
+fetched: '2026-12-02'
+sha256: 632fb279f14d5cf56df2adf7b269feb9016daba73fad8d13baf0c63d6efaa989
+page_updated: '2026-12-01'
 version: null
 ---
 
@@ -20,6 +20,75 @@ or add the feed URL directly:
 `https://developers.google.com/search/updates/search_docs_updates.rss`
 
 .
+
+## December 2026
+
+- December 1
+-
+### Added tips for using new generative AI reporting in Search Console
+
+**What**: Updated the AI optimization guide and the social and video platform content performance guide with tips for analyzing your data and information about new Search Console reporting, including clicks and CTR in the generative AI performance reports, AI query groups and impression share in the Insights report, generative AI reporting for platform properties, and property groups.**Why**: These Search Console features are now available. To learn more, check out our blog post about the new Search Console reporting.### Updated preferred sources and Search profile documentation for favorites
+
+**What**: Updated the favorites (formerly preferred sources) and Search profile badge documentation to reflect the unified favorites branding across Google Search and Discover. Existing JavaScript button implementations that haven't been customized automatically display the updated branding with no code changes required.**Why**: Google unified preferred sources in Search and follows on Search profiles and Discover under favorites.### Added information about the
+
+`googsrc=ai-uk`
+
+URL parameter**What**: Added a section to the identifying Google Search traffic guide about the`googsrc=ai-uk`
+
+URL parameter.**Why**: To explain how to identify traffic from users in the UK who clicked a link to your site from generative AI features in Google Search.
+
+## November 2026
+
+- November 27
+-
+### Ported still-relevant guidance from 2005 blog posts
+
+**What**: Ported information that's still relevant today from our oldest blog posts (from 2005!) to our sitemaps documentation, such as that nested sitemap index files aren't supported and HTML sitemaps can't be submitted in Search Console.**Why**: To preserve still-accurate guidance from early Search Central blog posts in our documentation.### Expanded guidance on handling
+
+`404`
+
+errors**What**: Updated the crawling errors troubleshooting guide with a video and guidance on when to ignore`404`
+
+errors, how`404`
+
+URLs affect crawl budget, updating sitemaps for removed URLs, and avoiding common pitfalls such as blocking`404`
+
+pages in`robots.txt`
+
+or redirecting them to your home page.**Why**: To consolidate our`404`
+
+troubleshooting guidance from the Search Console Help Center (now redirecting) into Search Central documentation. - November 24
+-
+### Added a ranking section to the Search Central documentation
+
+**What**: Added a ranking section to the Search Central documentation, which includes the following new pages:- Our principles for ranking results
+- How to stay informed on Google Search ranking updates
+- Submit feedback about ranking changes in Google Search
+
+**Why**: To bring information about how Google Search ranks results, how we give notice of ranking and policy changes, and how to submit feedback, all in one place.### Added documentation about generative AI controls and attribution
+
+**What**: Added the following new pages to the Search Central documentation:- Control how your content is used for generative AI at Google
+- Attribution and factuality in Search generative AI features
+
+**Why**: To better explain the available controls for managing how content is used for generative AI at Google and how Search generative AI features select and link to sources. - November 23
+-
+### Added an FAQ to the back button hijacking spam policy
+
+**What**: Added a back button hijacking FAQ section to the malicious practices section of our spam policies.**Why**: To answer common questions we've received about the back button hijacking policy. - November 18
+-
+### Removed the Data Feed validation tool from the book actions documentation
+
+**What**: Replaced the "Test your feed with the Data Feed validation tool" section of the book actions documentation with a Check your feed for common errors section, and removed the link to the Data Feed validation tool.**Why**: The Data Feed validation tool has been turned down and is no longer available. - November 12
+-
+### Added documentation on identifying traffic from Google Search
+
+**What**: Added a new page about identifying traffic from Google Search using HTTP`Referer`
+
+headers.**Why**: To document how site owners can identify and track traffic from Google Search in their web analytics systems. - November 9
+-
+### Added "things to do" query support to the aggregator and supplier units
+
+**What**: Updated the aggregator unit and supplier unit documentation to include support for "things to do" queries.**Why**: The aggregator unit and supplier unit now support "things to do" queries.
 
 ## October 2026
 
